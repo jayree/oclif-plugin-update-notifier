@@ -13,6 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/* eslint-disable no-await-in-loop */
 
 import { SpawnOptions } from 'node:child_process';
 import path from 'node:path';
@@ -52,25 +53,25 @@ async function getChangelogURL(plugin: Interfaces.Plugin, latest: string): Promi
     try {
       changeLogBaseUrl = `https://github.com/${pJson.repository}`;
       await got.head(changeLogBaseUrl);
-    } catch (error) {
+    } catch {
       try {
         const homepage = new URL(pJson.homepage);
         changeLogBaseUrl = combineURLs(homepage.origin, homepage.pathname);
         await got.head(changeLogBaseUrl);
-      } catch (err) {
-        changeLogUrl = '';
+      } catch {
+        /* fall through to the release url lookup below */
       }
     }
     try {
       const releaseUrl = combineURLs(changeLogBaseUrl, `releases/tag/v${latest}`);
       await got.head(releaseUrl);
       changeLogUrl = releaseUrl;
-    } catch (err) {
+    } catch {
       try {
         const releaseUrl = combineURLs(changeLogBaseUrl, `releases/tag/${latest}`);
         await got.head(releaseUrl);
         changeLogUrl = releaseUrl;
-      } catch (e) {
+      } catch {
         changeLogUrl = '';
       }
     }
@@ -83,7 +84,7 @@ export async function fetchInfo(options: Options): Promise<{ [pkg: string]: PkgU
   try {
     const pkgJson = await packageJson(options.pkg.name, { allVersions: true });
     const update: PkgUpdate = {};
-    for await (const distTag of Object.keys(pkgJson['dist-tags'])) {
+    for (const distTag of Object.keys(pkgJson['dist-tags'])) {
       const latest = pkgJson['dist-tags'][distTag];
       const type = semver.diff(options.pkg.version, latest) as string;
       let changeLogUrl: string;

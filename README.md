@@ -1,7 +1,7 @@
 # oclif-plugin-update-notifier
 [![oclif](https://img.shields.io/badge/cli-oclif-brightgreen.svg)](https://oclif.io)
 [![Version](https://img.shields.io/npm/v/oclif-plugin-update-notifier.svg?label=oclif-plugin-update-notifier)](https://npmjs.org/package/oclif-plugin-update-notifier)
-[![test-and-release](https://github.com/jayree/oclif-plugin-update-notifier/actions/workflows/release.yml/badge.svg)](https://github.com/jayree/oclif-plugin-update-notifier/actions/workflows/release.yml)
+[![tests](https://github.com/jayree/oclif-plugin-update-notifier/actions/workflows/test.yml/badge.svg)](https://github.com/jayree/oclif-plugin-update-notifier/actions/workflows/test.yml)
 [![Downloads/week](https://img.shields.io/npm/dw/oclif-plugin-update-notifier.svg)](https://npmjs.org/package/oclif-plugin-update-notifier)
 [![License](https://img.shields.io/npm/l/oclif-plugin-update-notifier.svg)](https://github.com/jayree/oclif-plugin-update-notifier/blob/main/package.json)
 

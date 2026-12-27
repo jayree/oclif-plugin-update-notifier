@@ -13,6 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+/* eslint-disable no-await-in-loop */
 
 import process from 'node:process';
 import { SpawnOptions, spawn } from 'node:child_process';
@@ -101,7 +102,7 @@ export class multiUpdateNotifier {
     }
 
     const checkPromises = [];
-    for await (const pkg of this.plugins) {
+    for (const pkg of this.plugins) {
       try {
         const options = {
           pkg,
@@ -118,7 +119,7 @@ export class multiUpdateNotifier {
 
         this.debug(options);
       } catch (error) {
-        this.debug(error as Error);
+        this.debug(error);
       }
     }
 
@@ -170,7 +171,7 @@ export class multiUpdateNotifier {
   }
 
   private async getUpdates(): Promise<void> {
-    for await (const pkg of this.plugins) {
+    for (const pkg of this.plugins) {
       if (await fs.pathExists(join(this.baseFolder, `${pkg.name}.json`))) {
         const config = (await fs.readJson(join(this.baseFolder, `${pkg.name}.json`))) as { update: PkgUpdate };
 

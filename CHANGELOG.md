@@ -1,3 +1,10 @@
+## [1.5.183](https://github.com/jayree/oclif-plugin-update-notifier/compare/v1.5.182...1.5.183) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** bump @salesforce/kit from 4.0.8 to 4.0.12 ([#1269](https://github.com/jayree/oclif-plugin-update-notifier/issues/1269)) ([049f60d](https://github.com/jayree/oclif-plugin-update-notifier/commit/049f60d76c94d7b61bff3655c8d1389dc0021495))
+
 ## [1.5.182](https://github.com/jayree/oclif-plugin-update-notifier/compare/v1.5.181...v1.5.182) (2026-10-30)
 
 

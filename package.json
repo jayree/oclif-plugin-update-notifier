@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@oclif/plugin-command-snapshot": "^6.0.7",
-    "@oclif/plugin-help": "^7.0.6",
+    "@oclif/plugin-help": "^7.0.16",
     "@salesforce/dev-scripts": "^15.0.1",
     "@types/boxen": "^3.0.5",
     "@types/chai": "^4.3.17",

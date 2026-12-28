@@ -1,3 +1,10 @@
+## [2.0.3](https://github.com/jayree/oclif-plugin-update-notifier/compare/2.0.2...2.0.3) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump actions/checkout from 6 to 7 ([#1144](https://github.com/jayree/oclif-plugin-update-notifier/issues/1144)) ([89ea0a8](https://github.com/jayree/oclif-plugin-update-notifier/commit/89ea0a826f9e98912420cd0a1f9531782251b254))
+
 ## [2.0.2](https://github.com/jayree/oclif-plugin-update-notifier/compare/2.0.1...2.0.2) (2026-12-28)
 
 

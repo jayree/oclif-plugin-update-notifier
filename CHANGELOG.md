@@ -1,3 +1,11 @@
+## [2.0.2](https://github.com/jayree/oclif-plugin-update-notifier/compare/2.0.1...2.0.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump got from 14.6.6 to 16.3.2 ([#1278](https://github.com/jayree/oclif-plugin-update-notifier/issues/1278)) ([6024aa1](https://github.com/jayree/oclif-plugin-update-notifier/commit/6024aa1b76b134414110b3cffd2a436da7493274))
+* **deps:** bump tslib from 2.8.1 to 2.9.1 ([#1253](https://github.com/jayree/oclif-plugin-update-notifier/issues/1253)) ([2594e23](https://github.com/jayree/oclif-plugin-update-notifier/commit/2594e232af1a2270b4875f75725c91aadb571066))
+
 ## [2.0.1](https://github.com/jayree/oclif-plugin-update-notifier/compare/2.0.0...2.0.1) (2026-12-28)
 
 

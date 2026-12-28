@@ -1,3 +1,10 @@
+## [1.5.185](https://github.com/jayree/oclif-plugin-update-notifier/compare/1.5.184...1.5.185) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump @jayree/changelog from 1.2.48 to 1.2.53 ([#1293](https://github.com/jayree/oclif-plugin-update-notifier/issues/1293)) ([f7b47a1](https://github.com/jayree/oclif-plugin-update-notifier/commit/f7b47a1fca500f45152958eaeeb2bdb56eb11e46))
+
 ## [1.5.184](https://github.com/jayree/oclif-plugin-update-notifier/compare/1.5.183...1.5.184) (2026-12-28)
 
 

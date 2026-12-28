@@ -19,7 +19,7 @@ $ npm install -g oclif-plugin-update-notifier
 $ oclif-example COMMAND
 running command...
 $ oclif-example (--version)
-oclif-plugin-update-notifier/1.5.184 linux-x64 node-v24.24.0
+oclif-plugin-update-notifier/1.5.185 linux-x64 node-v24.24.0
 $ oclif-example --help [COMMAND]
 USAGE
   $ oclif-example COMMAND
@@ -57,5 +57,5 @@ DESCRIPTION
   check installed plugins for updates
 ```
 
-_See code: [src/commands/plugins/update/check.ts](https://github.com/jayree/oclif-plugin-update-notifier/blob/1.5.184/src/commands/plugins/update/check.ts)_
+_See code: [src/commands/plugins/update/check.ts](https://github.com/jayree/oclif-plugin-update-notifier/blob/1.5.185/src/commands/plugins/update/check.ts)_
 <!-- commandsstop -->

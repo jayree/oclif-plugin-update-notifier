@@ -1,3 +1,16 @@
+## [2.0.0](https://github.com/jayree/oclif-plugin-update-notifier/compare/1.5.185...2.0.0) (2026-12-28)
+
+
+### ⚠ BREAKING CHANGES
+
+* raises minimum Node.js to >=22.0.0
+
+Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>
+
+### Features
+
+* require Node.js >=22.0.0 ([#1296](https://github.com/jayree/oclif-plugin-update-notifier/issues/1296)) ([faf9d0c](https://github.com/jayree/oclif-plugin-update-notifier/commit/faf9d0c1acad8e268985bcf4da76519deea1f72d))
+
 ## [1.5.185](https://github.com/jayree/oclif-plugin-update-notifier/compare/1.5.184...1.5.185) (2026-12-28)
 
 
